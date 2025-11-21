@@ -1,0 +1,288 @@
+body {
+    display: grid;
+    grid-template-columns: 550px auto;
+    margin: 0;
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.pp {
+    position: absolute;
+    margin-left: 100px;
+    margin-top: 70px;
+    width: 400px;
+    height: 400px;
+}
+/* LEFT SIDE */
+.left-side {
+    background: linear-gradient(135deg, #8B6F47 0%, #6B5344 50%, #7A5C3E 100%);
+}
+.left-container {
+    margin-top: 600px;
+    margin-left: 100px;
+}
+.left-title-box {
+    background-color: #5C4033;
+    color: #E8D4B8;
+    width: 220px;
+    padding-left: 20px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    font-size: 30px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+.left-value {
+    margin-top: 20px;
+    margin-left: 20px;
+    margin-bottom: 40px;
+}
+.left-list {
+    margin-bottom: 10px;
+}
+.link-list {
+    display: flex;
+    text-decoration: none;
+}
+.link-list:link {
+    color: #F5F5F5;
+}
+.link-list:visited {
+    color: #F5F5F5;
+}
+.link-list-dot {
+    height: 50px;
+    width: 10px;
+    background-color: #C17A4A;
+}
+.left-list-icon {
+    width: 50px;
+    margin-bottom: -5px;
+}
+.left-list-text {
+    border-bottom-style: solid;
+    border-color: #C17A4A;
+    align-self: center;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    padding-left: 20px;
+    padding-right: 20px;
+    margin-left: 10px;
+    color: #F5F5F5;
+}
+.left-list-title {
+    font-size: 23px;
+    font-weight: bold;
+    border-bottom-style: solid;
+    border-color: #E8D4B8;
+    color: #F5F5F5;
+}
+.left-list-time {
+    font-weight: bold;
+    color: #E8D4B8;
+}
+.left-subject-title {
+    margin-top: 20px;
+    font-weight: bold;
+    font-size: 25px;
+    color: #F5F5F5;
+}
+.left-subject-container {
+    width: 380px;
+    color: #5C4033;
+    background-color: #E8D4B8;
+}
+.left-subject-value {
+    padding: 0.01em 16px;
+    text-align: center;
+    color: #fff;
+    background-color: #C17A4A;
+}
+/* RIGHT SIDE */
+.right-side {
+    background: linear-gradient(135deg, #8B6F47 0%, #A0826D 25%, #6B5344 50%, #9B7653 75%, #7A5C3E 100%);
+    background-image: url('icon/motif-batik.jpg');
+    /* allow the background to move when user scrolls; JS will update background-position-y */
+    background-attachment: scroll;
+    background-position: right top;
+    background-repeat: no-repeat;
+     /* make the batik image fill the entire right-side area (cover all white areas)
+         use 100% of the container height so it extends to the bottom of the page */
+     background-size: 100% 100%;
+    color: white;
+}
+.name-container {
+    margin-top: 150px;
+    text-align: -webkit-right;
+}
+.name-profile {
+    width: 700px;
+    background-color: #E8D4B8;
+    text-align: left;
+    font-size: 60px;
+    font-weight: bold;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    box-shadow: 0 4px 8px rgba(122, 92, 62, 0.3);
+}
+.name-profile-text {
+    margin-left: 15px;
+    flex-grow: 0;
+    color: #FFFFFF;
+    letter-spacing: 1px;
+}
+.name-profile-divider-master {
+    flex-grow: 1;
+    margin-left: 15px;
+}
+.name-profile-divider {
+    height: 10px;
+    background-color: #5C4033;
+}
+.name-profile-divider-first {
+    margin-bottom: 10px;
+    height: 5px;
+    background-color: #C17A4A;
+}
+.name-profile-divider-last {
+    margin-top: 10px;
+    height: 5px;
+    background: #C17A4A;
+}
+.nick-profile {
+    text-align: left;
+    width: 700px;
+    font-size: 40px;
+    font-weight: bold;
+}
+.nick-profile-box {
+    border-left-style: solid;
+    border-bottom-style: solid;
+    border-right-style: solid;
+    border-color: #5C4033;
+    width: 400px;
+    text-align: center;
+    color: #FFFFFF;
+    font-weight: bold;
+}
+.desc-first {
+    margin-top: 50px;
+    text-align: left;
+    width: 700px;
+}
+.desc-first-text {
+    width: 600px;
+    text-align: justify;
+    color: #FFFFFF;
+    line-height: 1.6;
+    font-weight: bold;
+}
+.desc-last {
+    margin-top: 20px;
+    text-align: left;
+    width: 700px;
+}
+.desc-last-text {
+    width: 600px;
+    text-align: justify;
+    color: #FFFFFF;
+    line-height: 1.6;
+    font-weight: bold;
+}
+.right-container {
+    margin-top: 105px;
+}
+.right-title-box {
+    background-color: #5C4033;
+    color: #E8D4B8;
+    width: 400px;
+    padding-left: 20px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    font-size: 30px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    box-shadow: 0 4px 8px rgba(122, 92, 62, 0.3);
+}
+.right-value {
+    margin-left: 50px;
+}
+.right-title {
+    font-size: 23px;
+    font-weight: bold;
+    margin-top: 25px;
+    color: #FFFFFF;
+    letter-spacing: 1px;
+}
+.right-time {
+    margin-top: 15px;
+    width: 150px;
+    border-bottom-style: solid;
+    border-color: #E8D4B8;
+    font-weight: bold;
+    color: #FFFFFF;
+}
+.right-value-text {
+    margin-top: 10px;
+    text-align: justify;
+    margin-right: 30px;
+    color: #FFFFFF;
+    line-height: 1.6;
+    font-weight: bold;
+}
+.right-value-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin-top: 25px;
+    font-size: 23px;
+    font-weight: bold;
+    color: #FFFFFF;
+}
+.right-value-item {
+    width: 300px;
+    margin: 10px auto;
+    text-align: center;
+}
+.sosmed-container {
+    margin-top: 25px;
+    text-align: -webkit-right;
+}
+.sosmed-content {
+    background-color: #FFD700;
+    text-align: left;
+    font-size: 25px;
+    font-weight: bold;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+.sosmed {
+    margin-left: 15px;
+    flex-grow: 0;
+    color: #FFFFFF;
+    display: flex;
+}
+.sosmed-text {
+    letter-spacing: 3px;
+    align-self: center;
+    margin-right: 15px;
+}
+.sosmed-divider-master {
+    flex-grow: 1;
+    margin-left: 15px;
+}
+.sosmed-divider {
+    height: 8px;
+    background-color: #5C4033;
+}
+.sosmed-divider-first {
+    margin-bottom: 10px;
+    height: 3px;
+    background-color: #C17A4A;
+}
+.sosmed-divider-last {
+    margin-top: 10px;
+    height: 3px;
+    background: #C17A4A;
+}
